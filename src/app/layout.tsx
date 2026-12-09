@@ -27,6 +27,12 @@ export default function RootLayout({
             </Link>
             <nav aria-label="Primary" className="flex items-center gap-2">
               <Link
+                href="/du-topics-in-calculus/"
+                className="inline-flex min-h-[44px] items-center rounded-lg px-3 text-sm font-medium hover:bg-[var(--border)]/40"
+              >
+                DU Calculus
+              </Link>
+              <Link
                 href="/about/"
                 className="inline-flex min-h-[44px] items-center rounded-lg px-3 text-sm font-medium hover:bg-[var(--border)]/40"
               >

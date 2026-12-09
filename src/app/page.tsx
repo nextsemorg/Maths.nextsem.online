@@ -40,16 +40,16 @@ export default function HomePage() {
         </p>
         <div className="mt-6 flex flex-wrap gap-3">
           <Link
-            href="/about/"
+            href="/du-topics-in-calculus/"
             className="inline-flex min-h-[44px] items-center justify-center rounded-xl bg-[var(--accent)] px-5 py-2.5 text-sm font-semibold text-white transition hover:opacity-90"
           >
-            Explore Portal
+            DU Topics in Calculus (Sem I)
           </Link>
           <Link
-            href="/contact/"
+            href="/about/"
             className="inline-flex min-h-[44px] items-center justify-center rounded-xl border border-[var(--border)] px-5 py-2.5 text-sm font-semibold transition hover:bg-[var(--border)]/30"
           >
-            Contact NextSem
+            About Portal
           </Link>
         </div>
       </section>

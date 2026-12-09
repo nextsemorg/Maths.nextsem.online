@@ -7,6 +7,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date();
   return [
     { url: `${baseUrl}/`, lastModified },
+    { url: `${baseUrl}/du-topics-in-calculus/`, lastModified },
     { url: `${baseUrl}/about/`, lastModified },
     { url: `${baseUrl}/contact/`, lastModified },
     { url: `${baseUrl}/privacy/`, lastModified },
