@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { ThemeToggle } from "@/components/ThemeToggle";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -25,7 +26,7 @@ export default function RootLayout({
             >
               Maths.nextsem.online
             </Link>
-            <nav aria-label="Primary" className="flex items-center gap-2">
+            <nav aria-label="Primary" className="flex flex-wrap items-center gap-2">
               <Link
                 href="/du-topics-in-calculus/"
                 className="inline-flex min-h-[44px] items-center rounded-lg px-3 text-sm font-medium hover:bg-[var(--border)]/40"
@@ -44,6 +45,7 @@ export default function RootLayout({
               >
                 Contact
               </Link>
+              <ThemeToggle />
             </nav>
           </div>
         </header>
