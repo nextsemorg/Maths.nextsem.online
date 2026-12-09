@@ -13,6 +13,7 @@ const units = [
     unit: "Unit – 1",
     hours: "20 hours",
     title: "Limits, Continuity and Differentiability",
+    pdfUrl: "https://drive.google.com/file/d/1oWiyEVNrCswUnvUHlXjOz-OzQFYykaDU/view?usp=sharing",
     topics: [
       "Limit of a function",
       "ε–δ definition of a limit",
@@ -28,6 +29,7 @@ const units = [
     unit: "Unit – 2",
     hours: "20 hours",
     title: "Mean Value Theorems and its Applications",
+    pdfUrl: "https://drive.google.com/file/d/1iKgGmtgTPxOkugKDJ6TN4G3dSpOKEkcH/view?usp=sharing",
     topics: [
       "Rolle's theorem",
       "Mean value theorems and applications to monotonic functions and inequalities",
@@ -40,6 +42,7 @@ const units = [
     unit: "Unit – 3",
     hours: "20 hours",
     title: "Tracing of Curves and Reduction Formulae",
+    pdfUrl: "https://drive.google.com/file/d/1pPrvL9g-F29oO6uRVvQoqB5ZT-u5Bnxk/view?usp=sharing",
     topics: [
       "Asymptotes (parallel to axes and oblique)",
       "Concavity and inflexion points",
@@ -104,10 +107,20 @@ export default function DuTopicsInCalculusPage() {
         {/* Drive Resource Buttons */}
         <div className="flex flex-wrap gap-3 pt-2">
           <a
-            href="https://drive.google.com/file/d/1P7AsqOdOx4K2v4Z1CwiorDkd3ZhAGdiK/view?usp=sharing"
+            href="https://drive.google.com/file/d/1xWSUZTFj15EpVQ2-AL7Mt5WQaXOuCa4Y/view?usp=sharing"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex min-h-[44px] items-center gap-2 rounded-xl bg-[var(--accent)] px-4 py-2.5 text-sm font-semibold text-white transition hover:opacity-90"
+          >
+            <FileText className="h-4 w-4" aria-hidden="true" />
+            Complete Workbook PDF
+            <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+          </a>
+          <a
+            href="https://drive.google.com/file/d/1P7AsqOdOx4K2v4Z1CwiorDkd3ZhAGdiK/view?usp=sharing"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex min-h-[44px] items-center gap-2 rounded-xl border border-[var(--border)] px-4 py-2.5 text-sm font-semibold transition hover:bg-[var(--border)]/30"
           >
             <FileText className="h-4 w-4" aria-hidden="true" />
             PYQs PDF (2023–2024)
@@ -121,6 +134,16 @@ export default function DuTopicsInCalculusPage() {
           >
             <BookOpen className="h-4 w-4" aria-hidden="true" />
             Official Syllabus PDF (Drive)
+            <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+          </a>
+          <a
+            href="https://drive.google.com/drive/folders/11wGN_7OGtXuk-KvLN_H7mQi3Z22-oowX?usp=sharing"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex min-h-[44px] items-center gap-2 rounded-xl border border-[var(--border)] px-4 py-2.5 text-sm font-semibold transition hover:bg-[var(--border)]/30"
+          >
+            <GraduationCap className="h-4 w-4" aria-hidden="true" />
+            All Drive Files
             <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
           </a>
         </div>
@@ -170,7 +193,19 @@ export default function DuTopicsInCalculusPage() {
                   {u.hours}
                 </span>
               </div>
-              <h3 className="mt-3 text-lg font-bold">{u.title}</h3>
+              <div className="mt-3 flex flex-wrap items-center justify-between gap-3">
+                <h3 className="text-lg font-bold">{u.title}</h3>
+                <a
+                  href={u.pdfUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex min-h-[44px] items-center gap-2 rounded-xl bg-[var(--accent)]/15 px-3.5 py-2 text-xs font-semibold text-[var(--accent)] transition hover:bg-[var(--accent)]/25"
+                >
+                  <FileText className="h-4 w-4" aria-hidden="true" />
+                  {u.unit} Notes + PYQs PDF
+                  <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+                </a>
+              </div>
               <ul className="mt-4 space-y-2.5">
                 {u.topics.map((topic) => (
                   <li key={topic} className="flex items-start gap-2.5 text-sm leading-relaxed">
