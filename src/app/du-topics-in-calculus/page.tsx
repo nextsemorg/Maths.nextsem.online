@@ -110,10 +110,30 @@ export default function DuTopicsInCalculusPage() {
         {/* Drive Resource Buttons */}
         <div className="flex flex-wrap gap-3 pt-2">
           <a
-            href="https://drive.google.com/file/d/1xWSUZTFj15EpVQ2-AL7Mt5WQaXOuCa4Y/view?usp=sharing"
+            href="https://drive.google.com/file/d/1_sVpDlqrzN-xmDK91oaS3__IUk0yM34t/view?usp=sharing"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex min-h-[44px] items-center gap-2 rounded-xl bg-[var(--accent)] px-4 py-2.5 text-sm font-semibold text-white transition hover:opacity-90"
+          >
+            <FileText className="h-4 w-4" aria-hidden="true" />
+            All Formulae + Derivations (Dark)
+            <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+          </a>
+          <a
+            href="https://drive.google.com/file/d/1C91Va5WZdBvX94l1LsI9bFxqo9GG9ZWe/view?usp=sharing"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex min-h-[44px] items-center gap-2 rounded-xl border border-[var(--border)] px-4 py-2.5 text-sm font-semibold transition hover:bg-[var(--border)]/30"
+          >
+            <FileText className="h-4 w-4" aria-hidden="true" />
+            All Formulae + Derivations (Light)
+            <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+          </a>
+          <a
+            href="https://drive.google.com/file/d/1xWSUZTFj15EpVQ2-AL7Mt5WQaXOuCa4Y/view?usp=sharing"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex min-h-[44px] items-center gap-2 rounded-xl border border-[var(--border)] px-4 py-2.5 text-sm font-semibold transition hover:bg-[var(--border)]/30"
           >
             <FileText className="h-4 w-4" aria-hidden="true" />
             Complete Workbook PDF
